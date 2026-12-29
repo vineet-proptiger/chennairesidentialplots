@@ -3,18 +3,18 @@
 // 1. MASTER THEME COLORS 
 // ===============================
 window.THEME_COLORS = {
-  primary: "#0785DF",      
-  hover: "#0569B5",        
-  btnText: "#FFFFFF",      
-  mainHeading: "#071B46",  
-  subHeading: "#0785DF",   
-  heading: "#071B46",      
-  text: "#374151",         
-  brandNavy: "#071B46",    
-  accentBlue: "#0785DF",   
-  deepBlue: "#0569B5",     
-  lightBlue: "#86B9ED",    
-  softBg: "#EDF5FC"        
+  primary: "#0785DF",      // Accent Blue (CTAs, icons, active highlights)
+  hover: "#0569B5",        // Deep Blue (Hover states)
+  btnText: "#FFFFFF",      // White
+  mainHeading: "#122A48",  // Mandatory Dark Blue (Main Headings)
+  subHeading: "#0785DF",   // Accent Blue (Subheadings & Location)
+  heading: "#122A48",      // Mandatory Dark Blue (Brand, Navbar, Cards & Labels)
+  text: "#374151",         // Body Content & Paragraph Text Color
+  brandNavy: "#122A48",    // Mandatory Dark Blue
+  accentBlue: "#0785DF",   // Accent Blue
+  deepBlue: "#0569B5",     // Deep Blue
+  lightBlue: "#86B9ED",    // Light Blue
+  softBg: "#EDF5FC"        // Soft Background
 };
 
 // ===============================================================
@@ -203,9 +203,9 @@ window.applyThemeColors = function () {
   const primary = c.primary ? c.primary : "#0785DF";
   const hover = c.hover ? c.hover : "#0569B5";
   const btnText = c.btnText ? c.btnText : "#FFFFFF";
-  const mainHeading = c.mainHeading ? c.mainHeading : (c.heading ? c.heading : "#071B46");
+  const mainHeading = c.mainHeading ? c.mainHeading : (c.heading ? c.heading : "#122A48");
   const subHeading = c.subHeading ? c.subHeading : "#0785DF";
-  const heading = c.heading ? c.heading : "#071B46";
+  const heading = c.heading ? c.heading : "#122A48";
   const text = c.text ? c.text : "#374151";
   const lightBlue = c.lightBlue ? c.lightBlue : "#86B9ED";
   const softBg = c.softBg ? c.softBg : "#EDF5FC";

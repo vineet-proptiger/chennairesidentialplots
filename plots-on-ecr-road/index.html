@@ -139,8 +139,8 @@
   --secondary_font: var(--font-jost), Montserrat, sans-serif;
 
   /* Brand Colours */
-  --color-brand: #071B46;
-  --color-brand-hover: #102E63;
+  --color-brand: #122A48;
+  --color-brand-hover: #0A1B30;
   --color-brand-light: color-mix(in srgb, var(--color-brand) 8%, transparent);
 
   /* Accent Colours */
@@ -153,7 +153,7 @@
   /* Primary Colours */
   --color-primary: var(--color-brand);
   --color-primary-light: #254675;
-  --color-primary-dark: #04112E;
+  --color-primary-dark: #0A1B30;
 
   /* Navigation and Heading Colours */
   --color-nav-text: var(--color-brand);
@@ -223,9 +223,9 @@ button,[type='button'],[type='reset'],[type='submit'],[role="button"],.btn,.btn-
 .btn-gold,.btn-primary,.btn-brand{
   position:relative;
   overflow:hidden;
-  background:linear-gradient(135deg,var(--color-gold) 0%,var(--color-gold-light) 100%)!important;
+  background:linear-gradient(135deg,var(--color-brand) 0%,#0A1B30 100%)!important;
   color:var(--color-bg)!important;
-  border:1.5px solid var(--color-gold)!important;
+  border:1.5px solid var(--color-brand)!important;
   border-radius:8px!important;
   padding:12px 32px;
   font-family:var(--font-jost),'Montserrat',sans-serif;
@@ -241,7 +241,7 @@ button,[type='button'],[type='reset'],[type='submit'],[role="button"],.btn,.btn-
   transition:all 0.3s ease!important;
   -webkit-mask:none!important;
   mask:none!important;
-  filter:drop-shadow(0 4px 10px color-mix(in srgb,var(--color-gold) 35%,transparent))
+  filter:drop-shadow(0 4px 10px color-mix(in srgb,var(--color-brand) 32%,transparent))
 }
 
 .btn-gold::before{
@@ -263,20 +263,20 @@ button,[type='button'],[type='reset'],[type='submit'],[role="button"],.btn,.btn-
   color:var(--color-bg)!important;
   border-color:var(--color-gold-dark)!important;
   transform:translateY(-3px);
-  filter:drop-shadow(0 8px 20px color-mix(in srgb,var(--color-gold) 30%,transparent))
+  filter:drop-shadow(0 8px 20px color-mix(in srgb,var(--color-brand) 30%,transparent))
 }
 
 .btn-gold:active,.btn-primary:active{
   transform:translateY(0);
-  filter:drop-shadow(0 2px 6px color-mix(in srgb,var(--color-gold) 20%,transparent))
+  filter:drop-shadow(0 2px 6px color-mix(in srgb,var(--color-brand) 20%,transparent))
 }
 
 .btn-gold-outline{
   position:relative;
   overflow:hidden;
   background:var(--color-bg)!important;
-  color:var(--color-gold)!important;
-  border:1.5px solid var(--color-gold)!important;
+  color:var(--color-brand)!important;
+  border:1.5px solid var(--color-brand)!important;
   border-radius:8px!important;
   padding:12px 32px;
   font-family:var(--font-jost),'Montserrat',sans-serif;
@@ -295,11 +295,11 @@ button,[type='button'],[type='reset'],[type='submit'],[role="button"],.btn,.btn-
 }
 
 .btn-gold-outline:hover{
-  background:var(--color-gold)!important;
+  background:var(--color-brand)!important;
   color:var(--color-bg)!important;
-  border-color:var(--color-gold)!important;
+  border-color:var(--color-brand)!important;
   transform:translateY(-3px);
-  filter:drop-shadow(0 8px 20px color-mix(in srgb,var(--color-gold) 30%,transparent))
+  filter:drop-shadow(0 8px 20px color-mix(in srgb,var(--color-brand) 30%,transparent))
 }
 
 .highlight-card{
@@ -391,7 +391,7 @@ nav.fixed{
 }
 
 .modal-submit-btn{
-  background:linear-gradient(135deg,var(--color-gold) 0%,var(--color-gold-light) 100%)!important;
+  background:linear-gradient(135deg,var(--color-brand) 0%,#0A1B30 100%)!important;
   color:var(--color-bg)!important;
   border:1.5px solid var(--color-bg)!important;
   border-radius:50px!important;
@@ -401,8 +401,7 @@ nav.fixed{
   letter-spacing:0.06em!important;
   text-transform:uppercase!important;
   cursor:pointer!important;
-  box-shadow:0 4px 18px color-mix(in srgb,var(--color-dark) 25%,transparent),
-  0 2px 8px color-mix(in srgb,var(--color-gold) 40%,transparent)!important;
+  box-shadow:0 4px 18px color-mix(in srgb,var(--color-brand) 30%,transparent)!important;
   transition:all 0.3s ease!important;
   display:block!important;
   margin:20px auto 0!important;
@@ -412,10 +411,9 @@ nav.fixed{
 }
 
 .modal-submit-btn:hover{
-  background:linear-gradient(135deg,var(--color-gold-light) 0%,var(--color-gold) 100%)!important;
+  background:var(--color-gold-dark)!important;
   transform:translateY(-2px)!important;
-  box-shadow:0 6px 22px color-mix(in srgb,var(--color-dark) 35%,transparent),
-  0 3px 10px color-mix(in srgb,var(--color-gold) 60%,transparent)!important;
+  box-shadow:0 6px 22px color-mix(in srgb,var(--color-brand) 38%,transparent)!important;
   border-color:var(--color-bg)!important
 }
 
@@ -893,7 +891,7 @@ nav.fixed{
 
   .header_style2.sticky .mob_nav_trigger,
   .header_style2.scrolled-up-expanded .mob_nav_trigger{
-    background:var(--color-gold);
+    background:var(--color-brand);
     color:var(--color-bg)
   }
 }
@@ -1516,18 +1514,18 @@ nav.fixed{
   }
 
   .hero-cta-row .hero-btn-one{
-    color:var(--color-gold)!important;
-    border:1.5px solid var(--color-gold)!important;
+    color:var(--color-brand)!important;
+    border:1.5px solid var(--color-brand)!important;
     background:var(--color-bg)!important;
-    box-shadow:0 2px 6px color-mix(in srgb,var(--color-gold) 8%,transparent)!important
+    box-shadow:0 2px 6px color-mix(in srgb,var(--color-brand) 10%,transparent)!important
   }
 
   .hero-cta-row>a.btn-brand,
   .hero-cta-row>button.btn-brand{
-    background:linear-gradient(135deg,var(--color-gold) 0%,var(--color-gold-light) 100%)!important;
+    background:linear-gradient(135deg,var(--color-brand) 0%,#0A1B30 100%)!important;
     color:var(--color-bg)!important;
     border:none!important;
-    box-shadow:0 4px 14px color-mix(in srgb,var(--color-gold) 35%,transparent)!important
+    box-shadow:0 4px 14px color-mix(in srgb,var(--color-brand) 35%,transparent)!important
   }
 }
 
@@ -1671,7 +1669,7 @@ nav.fixed{
           <button
             type="button"
             onclick="document.getElementById('popupMenu')?.classList.remove('open'); openEnquireModal();"
-            class="w-full py-3.5 px-6 rounded-full bg-[#0a0a0a] hover:bg-[#071B46] text-white text-[15px] font-bold tracking-wide shadow-md transition-colors cursor-pointer"
+            class="w-full py-3.5 px-6 rounded-full bg-[#122A48] hover:bg-[#0569B5] text-white text-[15px] font-bold tracking-wide shadow-md transition-colors cursor-pointer"
             style="font-family: var(--font-jost);"
           >
             Book Site Visit
@@ -1921,7 +1919,7 @@ nav.fixed{
                       </svg>
                     </div>
                     <div class="min-w-0">
-                      <div class="text-[14px] sm:text-[15px] font-extrabold text-[#071B46] uppercase tracking-wide leading-tight" style="font-family: var(--font-jost);">
+                      <div class="text-[14px] sm:text-[15px] font-extrabold text-[#122A48] uppercase tracking-wide leading-tight" style="font-family: var(--font-jost);">
                         LAND PARCEL
                       </div>
                       <div class="text-[12.5px] sm:text-[13px] font-medium text-[#374151] mt-0.5 leading-snug" style="font-family: var(--font-sans);">
@@ -1944,7 +1942,7 @@ nav.fixed{
                       </svg>
                     </div>
                     <div class="min-w-0">
-                      <div class="text-[14px] sm:text-[15px] font-extrabold text-[#071B46] uppercase tracking-wide leading-tight" style="font-family: var(--font-jost);">
+                      <div class="text-[14px] sm:text-[15px] font-extrabold text-[#122A48] uppercase tracking-wide leading-tight" style="font-family: var(--font-jost);">
                         Current Status
                       </div>
                       <div class="text-[12.5px] sm:text-[13px] font-medium text-[#374151] mt-0.5 leading-snug" style="font-family: var(--font-sans);">
@@ -2209,17 +2207,17 @@ nav.fixed{
             <!-- Mobile Card 1 -->
             <div class="bg-white rounded-2xl border border-[#0785DF]/25 border-t-[3.5px] border-t-[#0785DF] shadow-[0_6px_20px_rgba(51,50,48,0.06)] p-5">
               <div class="flex items-center justify-between gap-2 pb-3.5 border-b border-[#D8E7F6]">
-                <span class="text-[16px] font-extrabold text-[#071B46] uppercase tracking-wide" style="font-family: var(--font-jost);">Size</span>
+                <span class="text-[16px] font-extrabold text-[#122A48] uppercase tracking-wide" style="font-family: var(--font-jost);">Size</span>
                 <span class="bg-[#EDF5FC] text-[#0785DF] border border-[#0785DF]/30 px-3 py-1 rounded-full text-[16px] font-bold whitespace-nowrap" style="font-family: var(--font-sans);" data-config="UNIT_1_SIZE"></span>
               </div>
               <div class="pt-3.5 pb-4 text-left">
                 <div class="text-[10.5px] font-bold uppercase tracking-wider text-gray-500 mb-1" style="font-family: var(--font-jost);">ESTIMATED PRICE</div>
-                <div class="text-[22px] font-extrabold text-[#071B46] leading-tight" style="font-family: var(--font-jost);"><span data-config="UNIT_1_PRICE"></span></div>
+                <div class="text-[22px] font-extrabold text-[#122A48] leading-tight" style="font-family: var(--font-jost);"><span data-config="UNIT_1_PRICE"></span></div>
               </div>
               <button
                 type="button"
                 onclick="openEnquireModal()"
-                class="w-full py-3 px-6 rounded-full text-[13.5px] font-bold tracking-wide transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer bg-gradient-to-r from-[#0785DF] to-[#86B9ED] hover:from-[#0569B5] hover:to-[#0785DF] text-white"
+                class="w-full py-3 px-6 rounded-full text-[13.5px] font-bold tracking-wide transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer bg-gradient-to-r from-[#122A48] to-[#0A1B30] hover:from-[#0569B5] hover:to-[#0785DF] text-white"
                 style="font-family: var(--font-jost);"
               >
                 Get Price Sheet
@@ -2229,17 +2227,17 @@ nav.fixed{
             <!-- Mobile Card 2 -->
             <div class="bg-white rounded-2xl border border-[#0785DF]/25 border-t-[3.5px] border-t-[#0785DF] shadow-[0_6px_20px_rgba(51,50,48,0.06)] p-5">
               <div class="flex items-center justify-between gap-2 pb-3.5 border-b border-[#D8E7F6]">
-                <span class="text-[16px] font-extrabold text-[#071B46] uppercase tracking-wide" style="font-family: var(--font-jost);">Size</span>
+                <span class="text-[16px] font-extrabold text-[#122A48] uppercase tracking-wide" style="font-family: var(--font-jost);">Size</span>
                 <span class="bg-[#EDF5FC] text-[#0785DF] border border-[#0785DF]/30 px-3 py-1 rounded-full text-[16px] font-bold whitespace-nowrap" style="font-family: var(--font-sans);" data-config="UNIT_2_SIZE"></span>
               </div>
               <div class="pt-3.5 pb-4 text-left">
                 <div class="text-[10.5px] font-bold uppercase tracking-wider text-gray-500 mb-1" style="font-family: var(--font-jost);">ESTIMATED PRICE</div>
-                <div class="text-[22px] font-extrabold text-[#071B46] leading-tight" style="font-family: var(--font-jost);" data-config="UNIT_2_PRICE"></div>
+                <div class="text-[22px] font-extrabold text-[#122A48] leading-tight" style="font-family: var(--font-jost);" data-config="UNIT_2_PRICE"></div>
               </div>
               <button
                 type="button"
                 onclick="openEnquireModal()"
-                class="w-full py-3 px-6 rounded-full text-[13.5px] font-bold tracking-wide transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer bg-gradient-to-r from-[#0785DF] to-[#86B9ED] hover:from-[#0569B5] hover:to-[#0785DF] text-white"
+                class="w-full py-3 px-6 rounded-full text-[13.5px] font-bold tracking-wide transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer bg-gradient-to-r from-[#122A48] to-[#0A1B30] hover:from-[#0569B5] hover:to-[#0785DF] text-white"
                 style="font-family: var(--font-jost);"
               >
                 Get Price List
@@ -2249,17 +2247,17 @@ nav.fixed{
             <!-- Mobile Card 3 -->
             <div class="bg-white rounded-2xl border border-[#0785DF]/25 border-t-[3.5px] border-t-[#0785DF] shadow-[0_6px_20px_rgba(51,50,48,0.06)] p-5">
               <div class="flex items-center justify-between gap-2 pb-3.5 border-b border-[#D8E7F6]">
-                <span class="text-[16px] font-extrabold text-[#071B46] uppercase tracking-wide" style="font-family: var(--font-jost);">Size</span>
+                <span class="text-[16px] font-extrabold text-[#122A48] uppercase tracking-wide" style="font-family: var(--font-jost);">Size</span>
                 <span class="bg-[#EDF5FC] text-[#0785DF] border border-[#0785DF]/30 px-3 py-1 rounded-full text-[16px] font-bold whitespace-nowrap" style="font-family: var(--font-sans);" data-config="UNIT_3_SIZE"></span>
               </div>
               <div class="pt-3.5 pb-4 text-left">
                 <div class="text-[10.5px] font-bold uppercase tracking-wider text-gray-500 mb-1" style="font-family: var(--font-jost);">ESTIMATED PRICE</div>
-                <div class="text-[22px] font-extrabold text-[#071B46] leading-tight" style="font-family: var(--font-jost);" data-config="UNIT_3_PRICE"></div>
+                <div class="text-[22px] font-extrabold text-[#122A48] leading-tight" style="font-family: var(--font-jost);" data-config="UNIT_3_PRICE"></div>
               </div>
               <button
                 type="button"
                 onclick="openEnquireModal()"
-                class="w-full py-3 px-6 rounded-full text-[13.5px] font-bold tracking-wide transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer bg-gradient-to-r from-[#0785DF] to-[#86B9ED] hover:from-[#0569B5] hover:to-[#0785DF] text-white"
+                class="w-full py-3 px-6 rounded-full text-[13.5px] font-bold tracking-wide transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer bg-gradient-to-r from-[#122A48] to-[#0A1B30] hover:from-[#0569B5] hover:to-[#0785DF] text-white"
                 style="font-family: var(--font-jost);"
               >
                 Get Price List
@@ -2269,17 +2267,17 @@ nav.fixed{
             <!-- Mobile Card 4 -->
             <div class="bg-white rounded-2xl border border-[#0785DF]/25 border-t-[3.5px] border-t-[#0785DF] shadow-[0_6px_20px_rgba(51,50,48,0.06)] p-5">
               <div class="flex items-center justify-between gap-2 pb-3.5 border-b border-[#D8E7F6]">
-                <span class="text-[16px] font-extrabold text-[#071B46] uppercase tracking-wide" style="font-family: var(--font-jost);">Size</span>
+                <span class="text-[16px] font-extrabold text-[#122A48] uppercase tracking-wide" style="font-family: var(--font-jost);">Size</span>
                 <span class="bg-[#EDF5FC] text-[#0785DF] border border-[#0785DF]/30 px-3 py-1 rounded-full text-[16px] font-bold whitespace-nowrap" style="font-family: var(--font-sans);" data-config="UNIT_4_SIZE"></span>
               </div>
               <div class="pt-3.5 pb-4 text-left">
                 <div class="text-[10.5px] font-bold uppercase tracking-wider text-gray-500 mb-1" style="font-family: var(--font-jost);">ESTIMATED PRICE</div>
-                <div class="text-[22px] font-extrabold text-[#071B46] leading-tight" style="font-family: var(--font-jost);" data-config="UNIT_4_PRICE"></div>
+                <div class="text-[22px] font-extrabold text-[#122A48] leading-tight" style="font-family: var(--font-jost);" data-config="UNIT_4_PRICE"></div>
               </div>
               <button
                 type="button"
                 onclick="openEnquireModal()"
-                class="w-full py-3 px-6 rounded-full text-[13.5px] font-bold tracking-wide transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer bg-gradient-to-r from-[#0785DF] to-[#86B9ED] hover:from-[#0569B5] hover:to-[#0785DF] text-white"
+                class="w-full py-3 px-6 rounded-full text-[13.5px] font-bold tracking-wide transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer bg-gradient-to-r from-[#122A48] to-[#0A1B30] hover:from-[#0569B5] hover:to-[#0785DF] text-white"
                 style="font-family: var(--font-jost);"
               >
                 Get Price List
@@ -2290,7 +2288,7 @@ nav.fixed{
           <!-- Desktop Table -->
           <div class="hidden md:block bg-white rounded-2xl overflow-hidden shadow-[0_12px_36px_rgba(51,50,48,0.08)] border border-[#0785DF]/25">
             <!-- Table Header (Desktop) -->
-            <div class="hidden md:grid grid-cols-4 items-center bg-[#071B46] text-white py-4 px-6 text-center border-b-2 border-[#0785DF]" style="font-family: var(--font-jost);">
+            <div class="hidden md:grid grid-cols-4 items-center bg-[#122A48] text-white py-4 px-6 text-center border-b-2 border-[#0785DF]" style="font-family: var(--font-jost);">
               <div class="text-[12.5px] font-bold uppercase tracking-widest">Plot Availabilty</div>
               <div class="text-[12.5px] font-bold uppercase tracking-widest">Size</div>
               <div class="text-[12.5px] font-bold uppercase tracking-widest">Estimated Price</div>
@@ -2301,17 +2299,17 @@ nav.fixed{
             <div class="divide-y divide-[#D8E7F6]">
               <!-- Row 1: Unit 1 -->
               <div class="grid grid-cols-1 md:grid-cols-4 items-center gap-3 md:gap-4 py-5 px-6 text-center hover:bg-[#EDF5FC]/70 transition-colors">
-                <div class="text-[16px] sm:text-[17px] font-extrabold text-[#071B46] uppercase tracking-wide" style="font-family: var(--font-jost);" data-config="UNIT_1_TYPE"></div>
+                <div class="text-[16px] sm:text-[17px] font-extrabold text-[#122A48] uppercase tracking-wide" style="font-family: var(--font-jost);" data-config="UNIT_1_TYPE"></div>
                 <div class="text-[14.5px] sm:text-[15px] font-medium text-[#374151]" style="font-family: var(--font-sans);">
                   <span class="md:hidden font-semibold text-[#0569B5] mr-1">Size:</span>
                   <span data-config="UNIT_1_SIZE"></span>
                 </div>
-                <div class="text-[16px] sm:text-[17px] font-extrabold text-[#071B46]" style="font-family: var(--font-jost);"><span data-config="UNIT_1_PRICE"></span> </div>
+                <div class="text-[16px] sm:text-[17px] font-extrabold text-[#122A48]" style="font-family: var(--font-jost);"><span data-config="UNIT_1_PRICE"></span> </div>
                 <div class="flex justify-center">
                   <button
                     type="button"
                     onclick="openEnquireModal()"
-                    class="py-2.5 px-7 rounded-full text-[13px] font-bold tracking-wide transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer bg-gradient-to-r from-[#0785DF] to-[#86B9ED] hover:from-[#0569B5] hover:to-[#0785DF] text-white"
+                    class="py-2.5 px-7 rounded-full text-[13px] font-bold tracking-wide transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer bg-gradient-to-r from-[#122A48] to-[#0A1B30] hover:from-[#0569B5] hover:to-[#0785DF] text-white"
                     style="font-family: var(--font-jost);"
                   >
                     Get Price Sheet
@@ -2321,17 +2319,17 @@ nav.fixed{
 
               <!-- Row 2: Unit 2 -->
               <div class="grid grid-cols-1 md:grid-cols-4 items-center gap-3 md:gap-4 py-5 px-6 text-center hover:bg-[#EDF5FC]/70 transition-colors">
-                <div class="text-[16px] sm:text-[17px] font-extrabold text-[#071B46] uppercase tracking-wide" style="font-family: var(--font-jost);" data-config="UNIT_2_TYPE"></div>
+                <div class="text-[16px] sm:text-[17px] font-extrabold text-[#122A48] uppercase tracking-wide" style="font-family: var(--font-jost);" data-config="UNIT_2_TYPE"></div>
                 <div class="text-[14.5px] sm:text-[15px] font-medium text-[#374151]" style="font-family: var(--font-sans);">
                   <span class="md:hidden font-semibold text-[#0569B5] mr-1">Size:</span>
                   <span data-config="UNIT_2_SIZE"></span>
                 </div>
-                <div class="text-[16px] sm:text-[17px] font-extrabold text-[#071B46]" style="font-family: var(--font-jost);" data-config="UNIT_2_PRICE"></div>
+                <div class="text-[16px] sm:text-[17px] font-extrabold text-[#122A48]" style="font-family: var(--font-jost);" data-config="UNIT_2_PRICE"></div>
                 <div class="flex justify-center">
                   <button
                     type="button"
                     onclick="openEnquireModal()"
-                    class="py-2.5 px-7 rounded-full text-[13px] font-bold tracking-wide transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer bg-gradient-to-r from-[#0785DF] to-[#86B9ED] hover:from-[#0569B5] hover:to-[#0785DF] text-white"
+                    class="py-2.5 px-7 rounded-full text-[13px] font-bold tracking-wide transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer bg-gradient-to-r from-[#122A48] to-[#0A1B30] hover:from-[#0569B5] hover:to-[#0785DF] text-white"
                     style="font-family: var(--font-jost);"
                   >
                     Get Price List
@@ -2341,17 +2339,17 @@ nav.fixed{
 
               <!-- Row 3: Unit 3 -->
               <div class="grid grid-cols-1 md:grid-cols-4 items-center gap-3 md:gap-4 py-5 px-6 text-center hover:bg-[#EDF5FC]/70 transition-colors">
-                <div class="text-[16px] sm:text-[17px] font-extrabold text-[#071B46] uppercase tracking-wide" style="font-family: var(--font-jost);" data-config="UNIT_3_TYPE"></div>
+                <div class="text-[16px] sm:text-[17px] font-extrabold text-[#122A48] uppercase tracking-wide" style="font-family: var(--font-jost);" data-config="UNIT_3_TYPE"></div>
                 <div class="text-[14.5px] sm:text-[15px] font-medium text-[#374151]" style="font-family: var(--font-sans);">
                   <span class="md:hidden font-semibold text-[#0569B5] mr-1">Size:</span>
                   <span data-config="UNIT_3_SIZE"></span>
                 </div>
-                <div class="text-[16px] sm:text-[17px] font-extrabold text-[#071B46]" style="font-family: var(--font-jost);" data-config="UNIT_3_PRICE"></div>
+                <div class="text-[16px] sm:text-[17px] font-extrabold text-[#122A48]" style="font-family: var(--font-jost);" data-config="UNIT_3_PRICE"></div>
                 <div class="flex justify-center">
                   <button
                     type="button"
                     onclick="openEnquireModal()"
-                    class="py-2.5 px-7 rounded-full text-[13px] font-bold tracking-wide transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer bg-gradient-to-r from-[#0785DF] to-[#86B9ED] hover:from-[#0569B5] hover:to-[#0785DF] text-white"
+                    class="py-2.5 px-7 rounded-full text-[13px] font-bold tracking-wide transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer bg-gradient-to-r from-[#122A48] to-[#0A1B30] hover:from-[#0569B5] hover:to-[#0785DF] text-white"
                     style="font-family: var(--font-jost);"
                   >
                     Get Price List
@@ -2361,17 +2359,17 @@ nav.fixed{
 
               <!-- Row 4: Unit 4 -->
               <div class="grid grid-cols-1 md:grid-cols-4 items-center gap-3 md:gap-4 py-5 px-6 text-center hover:bg-[#EDF5FC]/70 transition-colors">
-                <div class="text-[16px] sm:text-[17px] font-extrabold text-[#071B46] uppercase tracking-wide" style="font-family: var(--font-jost);" data-config="UNIT_4_TYPE"></div>
+                <div class="text-[16px] sm:text-[17px] font-extrabold text-[#122A48] uppercase tracking-wide" style="font-family: var(--font-jost);" data-config="UNIT_4_TYPE"></div>
                 <div class="text-[14.5px] sm:text-[15px] font-medium text-[#374151]" style="font-family: var(--font-sans);">
                   <span class="md:hidden font-semibold text-[#0569B5] mr-1">Size:</span>
                   <span data-config="UNIT_4_SIZE"></span>
                 </div>
-                <div class="text-[16px] sm:text-[17px] font-extrabold text-[#071B46]" style="font-family: var(--font-jost);" data-config="UNIT_4_PRICE"></div>
+                <div class="text-[16px] sm:text-[17px] font-extrabold text-[#122A48]" style="font-family: var(--font-jost);" data-config="UNIT_4_PRICE"></div>
                 <div class="flex justify-center">
                   <button
                     type="button"
                     onclick="openEnquireModal()"
-                    class="py-2.5 px-7 rounded-full text-[13px] font-bold tracking-wide transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer bg-gradient-to-r from-[#0785DF] to-[#86B9ED] hover:from-[#0569B5] hover:to-[#0785DF] text-white"
+                    class="py-2.5 px-7 rounded-full text-[13px] font-bold tracking-wide transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer bg-gradient-to-r from-[#122A48] to-[#0A1B30] hover:from-[#0569B5] hover:to-[#0785DF] text-white"
                     style="font-family: var(--font-jost);"
                   >
                     Get Price List
@@ -2396,7 +2394,7 @@ nav.fixed{
     >
       <div class="container-fluid max-w-[1300px] mx-auto relative z-10 py-2 px-4 sm:px-6 lg:px-8">
   <h2 
-    class="highlights-title text-[18px] sm:text-[24px] md:text-[28px] font-semibold leading-tight capitalize tracking-wider text-[#071B46] text-center" 
+    class="highlights-title text-[18px] sm:text-[24px] md:text-[28px] font-semibold leading-tight capitalize tracking-wider text-[#122A48] text-center" 
     data-aos="fade-up" 
     data-aos-duration="1000"
     style="font-family: var(--font-jost), Montserrat, sans-serif; margin-bottom: 10px;"
@@ -2538,7 +2536,7 @@ nav.fixed{
         <!-- Section Header -->
         <div style="margin-bottom: 36px; text-align: center;" data-aos="fade-down" data-aos-duration="1000">
           <h2
-            class="location-title text-[18px] sm:text-[24px] md:text-[28px] font-semibold leading-tight capitalize tracking-wider text-[#071B46] text-center"
+            class="location-title text-[18px] sm:text-[24px] md:text-[28px] font-semibold leading-tight capitalize tracking-wider text-[#122A48] text-center"
             style="font-family: var(--font-jost), Montserrat, sans-serif; margin-bottom: 12px;"
           >
             Location &amp; Connectivity
@@ -2565,10 +2563,10 @@ nav.fixed{
       class="text-[14.5px] sm:text-[17px] font-bold text-[#1A2024] tracking-wide uppercase flex items-center gap-1.5 sm:gap-2 m-0"
       style="font-family: var(--font-jost);"
     >
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#071B46" stroke-width="2" class="shrink-0"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#122A48" stroke-width="2" class="shrink-0"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
       <span class="location-subtitle">SEAMLESS CONNECTIVITY</span>
     </h3>
-    <span class="location-origin text-[11px] font-bold text-[#071B46] bg-[#EDF5FC] px-2.5 py-0.5 rounded-full border border-[#071B46]/30 whitespace-nowrap shrink-0 inline-flex items-center gap-1 shadow-2xs">📍 Origin: <span data-config="PROJECT_NAME"></span></span>
+    <span class="location-origin text-[11px] font-bold text-[#122A48] bg-[#EDF5FC] px-2.5 py-0.5 rounded-full border border-[#122A48]/30 whitespace-nowrap shrink-0 inline-flex items-center gap-1 shadow-2xs">📍 Origin: <span data-config="PROJECT_NAME"></span></span>
   </div>
 
   <!-- Vertical Transit Spine -->
@@ -2577,7 +2575,7 @@ nav.fixed{
     <!-- Continuous Vertical Line -->
     <div 
       class="absolute left-[11px] top-2 bottom-3 w-[2px] rounded-full pointer-events-none"
-      style="background: linear-gradient(to bottom, #0785DF 0%, #071B46 50%, #0785DF 100%);"
+      style="background: linear-gradient(to bottom, #0785DF 0%, #122A48 50%, #0785DF 100%);"
     ></div>
 
     <!-- Pattipulam Bus Stop -->
@@ -2586,7 +2584,7 @@ nav.fixed{
         <span class="w-[10px] h-[10px] rounded-full bg-white border-[2.5px] border-[#0785DF] transition-transform duration-200"></span>
       </div>
       <span class="text-[14.5px] font-semibold text-gray-800 pl-1" style="font-family: var(--font-sans);">Pattipulam Arasamaram Bus Stop</span>
-      <span class="text-[12px] font-extrabold text-[#071B46] bg-[#EDF5FC] border border-[#071B46]/30 px-2.5 py-0.5 rounded-full whitespace-nowrap ml-3" style="font-family: var(--font-jost);">Approx. 1.3 Km</span>
+      <span class="text-[12px] font-extrabold text-[#122A48] bg-[#EDF5FC] border border-[#122A48]/30 px-2.5 py-0.5 rounded-full whitespace-nowrap ml-3" style="font-family: var(--font-jost);">Approx. 1.3 Km</span>
     </div>
 
     <!-- Kaldan Samudhra Palace -->
@@ -2595,7 +2593,7 @@ nav.fixed{
         <span class="w-[10px] h-[10px] rounded-full bg-white border-[2.5px] border-[#0785DF] transition-transform duration-200"></span>
       </div>
       <span class="text-[14.5px] font-semibold text-gray-800 pl-1" style="font-family: var(--font-sans);">Kaldan Samudhra Palace</span>
-      <span class="text-[12px] font-extrabold text-[#071B46] bg-[#EDF5FC] border border-[#071B46]/30 px-2.5 py-0.5 rounded-full whitespace-nowrap ml-3" style="font-family: var(--font-jost);">Approx. 4.5 Km</span>
+      <span class="text-[12px] font-extrabold text-[#122A48] bg-[#EDF5FC] border border-[#122A48]/30 px-2.5 py-0.5 rounded-full whitespace-nowrap ml-3" style="font-family: var(--font-jost);">Approx. 4.5 Km</span>
     </div>
 
     <!-- Mahabalipuram -->
@@ -2604,7 +2602,7 @@ nav.fixed{
         <span class="w-[10px] h-[10px] rounded-full bg-white border-[2.5px] border-[#0785DF] transition-transform duration-200"></span>
       </div>
       <span class="text-[14.5px] font-semibold text-gray-800 pl-1" style="font-family: var(--font-sans);">Mahabalipuram</span>
-      <span class="text-[12px] font-extrabold text-[#071B46] bg-[#EDF5FC] border border-[#071B46]/30 px-2.5 py-0.5 rounded-full whitespace-nowrap ml-3" style="font-family: var(--font-jost);">Approx. 6 Km</span>
+      <span class="text-[12px] font-extrabold text-[#122A48] bg-[#EDF5FC] border border-[#122A48]/30 px-2.5 py-0.5 rounded-full whitespace-nowrap ml-3" style="font-family: var(--font-jost);">Approx. 6 Km</span>
     </div>
 
     <!-- St. Mary's CBSE School -->
@@ -2613,7 +2611,7 @@ nav.fixed{
         <span class="w-[10px] h-[10px] rounded-full bg-white border-[2.5px] border-[#0785DF] transition-transform duration-200"></span>
       </div>
       <span class="text-[14.5px] font-semibold text-gray-800 pl-1" style="font-family: var(--font-sans);">St. Mary's CBSE School</span>
-      <span class="text-[12px] font-extrabold text-[#071B46] bg-[#EDF5FC] border border-[#071B46]/30 px-2.5 py-0.5 rounded-full whitespace-nowrap ml-3" style="font-family: var(--font-jost);">Approx. 6.3 Km</span>
+      <span class="text-[12px] font-extrabold text-[#122A48] bg-[#EDF5FC] border border-[#122A48]/30 px-2.5 py-0.5 rounded-full whitespace-nowrap ml-3" style="font-family: var(--font-jost);">Approx. 6.3 Km</span>
     </div>
 
     <!-- Unittas Hospital -->
@@ -2622,7 +2620,7 @@ nav.fixed{
         <span class="w-[10px] h-[10px] rounded-full bg-white border-[2.5px] border-[#0785DF] transition-transform duration-200"></span>
       </div>
       <span class="text-[14.5px] font-semibold text-gray-800 pl-1" style="font-family: var(--font-sans);">Unittas Multispeciality Hospital</span>
-      <span class="text-[12px] font-extrabold text-[#071B46] bg-[#EDF5FC] border border-[#071B46]/30 px-2.5 py-0.5 rounded-full whitespace-nowrap ml-3" style="font-family: var(--font-jost);">Approx. 8.6 Km</span>
+      <span class="text-[12px] font-extrabold text-[#122A48] bg-[#EDF5FC] border border-[#122A48]/30 px-2.5 py-0.5 rounded-full whitespace-nowrap ml-3" style="font-family: var(--font-jost);">Approx. 8.6 Km</span>
     </div>
 
     <!-- Kovalam Beach -->
@@ -2631,7 +2629,7 @@ nav.fixed{
         <span class="w-[10px] h-[10px] rounded-full bg-white border-[2.5px] border-[#0785DF] transition-transform duration-200"></span>
       </div>
       <span class="text-[14.5px] font-semibold text-gray-800 pl-1" style="font-family: var(--font-sans);">Kovalam Beach</span>
-      <span class="text-[12px] font-extrabold text-[#071B46] bg-[#EDF5FC] border border-[#071B46]/30 px-2.5 py-0.5 rounded-full whitespace-nowrap ml-3" style="font-family: var(--font-jost);">Approx. 16 Km</span>
+      <span class="text-[12px] font-extrabold text-[#122A48] bg-[#EDF5FC] border border-[#122A48]/30 px-2.5 py-0.5 rounded-full whitespace-nowrap ml-3" style="font-family: var(--font-jost);">Approx. 16 Km</span>
     </div>
 
     <!-- The Marina Mall -->
@@ -2640,7 +2638,7 @@ nav.fixed{
         <span class="w-[10px] h-[10px] rounded-full bg-white border-[2.5px] border-[#0785DF] transition-transform duration-200"></span>
       </div>
       <span class="text-[14.5px] font-semibold text-gray-800 pl-1" style="font-family: var(--font-sans);">The Marina Mall, OMR</span>
-      <span class="text-[12px] font-extrabold text-[#071B46] bg-[#EDF5FC] border border-[#071B46]/30 px-2.5 py-0.5 rounded-full whitespace-nowrap ml-3" style="font-family: var(--font-jost);">Approx. 24 Km</span>
+      <span class="text-[12px] font-extrabold text-[#122A48] bg-[#EDF5FC] border border-[#122A48]/30 px-2.5 py-0.5 rounded-full whitespace-nowrap ml-3" style="font-family: var(--font-jost);">Approx. 24 Km</span>
     </div>
 
     <!-- SIPCOT IT Park -->
@@ -2649,7 +2647,7 @@ nav.fixed{
         <span class="w-[10px] h-[10px] rounded-full bg-white border-[2.5px] border-[#0785DF] transition-transform duration-200"></span>
       </div>
       <span class="text-[14.5px] font-semibold text-gray-800 pl-1" style="font-family: var(--font-sans);">SIPCOT IT Park, Siruseri</span>
-      <span class="text-[12px] font-extrabold text-[#071B46] bg-[#EDF5FC] border border-[#071B46]/30 px-2.5 py-0.5 rounded-full whitespace-nowrap ml-3" style="font-family: var(--font-jost);">Approx. 25 Km</span>
+      <span class="text-[12px] font-extrabold text-[#122A48] bg-[#EDF5FC] border border-[#122A48]/30 px-2.5 py-0.5 rounded-full whitespace-nowrap ml-3" style="font-family: var(--font-jost);">Approx. 25 Km</span>
     </div>
 
     <!-- Chennai International Airport -->
@@ -2658,7 +2656,7 @@ nav.fixed{
         <span class="w-[10px] h-[10px] rounded-full bg-white border-[2.5px] border-[#0785DF] transition-transform duration-200"></span>
       </div>
       <span class="text-[14.5px] font-semibold text-gray-800 pl-1" style="font-family: var(--font-sans);">Chennai International Airport</span>
-      <span class="text-[12px] font-extrabold text-[#071B46] bg-[#EDF5FC] border border-[#071B46]/30 px-2.5 py-0.5 rounded-full whitespace-nowrap ml-3" style="font-family: var(--font-jost);">Approx. 54 Km</span>
+      <span class="text-[12px] font-extrabold text-[#122A48] bg-[#EDF5FC] border border-[#122A48]/30 px-2.5 py-0.5 rounded-full whitespace-nowrap ml-3" style="font-family: var(--font-jost);">Approx. 54 Km</span>
     </div>
 
   </div>
@@ -2668,7 +2666,7 @@ nav.fixed{
 
           <!-- LEFT — Location Aerial Map -->
           <div class="w-full lg:flex-1 lg:order-1 flex flex-col justify-center">
-            <div style="overflow: hidden; border: 1px solid #0785DF; border-radius: 16px; width: 100%; height: 100%; position: relative; background: #071B46; box-shadow: 0 12px 32px rgba(51, 50, 48, 0.22); display: flex; align-items: center; justify-content: center; min-height: 400px;">
+            <div style="overflow: hidden; border: 1px solid #0785DF; border-radius: 16px; width: 100%; height: 100%; position: relative; background: #122A48; box-shadow: 0 12px 32px rgba(18, 42, 72, 0.24); display: flex; align-items: center; justify-content: center; min-height: 400px;">
               <div id="locationMapSlot" style="width: 100%; height: 100%; min-height: 400px;"></div>
               <script>
                 (function () {
@@ -2726,7 +2724,7 @@ nav.fixed{
               type="button"
               id="tabBtnFloor"
               onclick="switchPlanTab('floor')"
-              class="px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-[#0785DF] bg-[#0785DF] text-white"
+              class="px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-[#122A48] bg-[#122A48] text-white"
             >
               Floor Plan
             </button>
@@ -2734,7 +2732,7 @@ nav.fixed{
               type="button"
               id="tabBtnMaster"
               onclick="switchPlanTab('master')"
-              class="px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-l-0 border-[#0785DF] bg-white text-[#0785DF]"
+              class="px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-l-0 border-[#122A48] bg-white text-[#122A48]"
             >
               Master Plan
             </button>
@@ -2758,7 +2756,7 @@ nav.fixed{
                 class="w-full h-auto mx-auto transition-all duration-500 filter blur-[6px] group-hover:blur-[3px] group-hover:scale-[1.02]" 
               />
               <div class="absolute inset-0 bg-black/15 group-hover:bg-black/25 transition-all duration-300 flex items-center justify-center">
-                <span class="bg-[#0785DF] group-hover:bg-[#0569B5] text-white border-2 border-white px-5 py-3 rounded text-[13px] sm:text-[14px] font-semibold tracking-wider uppercase flex items-center gap-2 shadow-lg transition-colors duration-300">
+                <span class="bg-[#122A48] group-hover:bg-[#0569B5] text-white border-2 border-white px-5 py-3 rounded text-[13px] sm:text-[14px] font-semibold tracking-wider uppercase flex items-center gap-2 shadow-lg transition-colors duration-300">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
                   View Master Plan
                 </span>
@@ -2784,14 +2782,14 @@ nav.fixed{
                     <span class="w-10 h-10 rounded-full bg-white shadow-md flex items-center justify-center text-[#0785DF]">
                       <i class="fa-solid fa-lock text-[15px]"></i>
                     </span>
-                    <span class="bg-white group-hover:bg-[#EDF5FC] text-[#071B46] shadow-lg px-4 py-2 rounded-full text-[12px] font-bold tracking-wide inline-flex items-center gap-2 transition-colors duration-300" style="font-family: var(--font-jost);">
+                    <span class="bg-white group-hover:bg-[#EDF5FC] text-[#122A48] shadow-lg px-4 py-2 rounded-full text-[12px] font-bold tracking-wide inline-flex items-center gap-2 transition-colors duration-300" style="font-family: var(--font-jost);">
                       <i class="fa-regular fa-eye text-[#0785DF] text-[13px]"></i>
                       Unlock Floor Plan
                     </span>
                   </div>
                 </a>
                 <div class="p-4 text-center border-t border-gray-100 bg-white">
-                  <h4 class="text-[15.5px] text-[#071B46] font-semibold mb-1" style="font-family: var(--font-jost);" data-config="UNIT_1_TITLE"></h4>
+                  <h4 class="text-[15.5px] text-[#122A48] font-semibold mb-1" style="font-family: var(--font-jost);" data-config="UNIT_1_TITLE"></h4>
                   <p class="text-[12.5px] text-gray-600 font-medium m-0">Size : <span data-config="UNIT_1_SIZE"></span></p>
                 </div>
               </div>
@@ -2809,14 +2807,14 @@ nav.fixed{
                     <span class="w-10 h-10 rounded-full bg-white shadow-md flex items-center justify-center text-[#0785DF]">
                       <i class="fa-solid fa-lock text-[15px]"></i>
                     </span>
-                    <span class="bg-white group-hover:bg-[#EDF5FC] text-[#071B46] shadow-lg px-4 py-2 rounded-full text-[12px] font-bold tracking-wide inline-flex items-center gap-2 transition-colors duration-300" style="font-family: var(--font-jost);">
+                    <span class="bg-white group-hover:bg-[#EDF5FC] text-[#122A48] shadow-lg px-4 py-2 rounded-full text-[12px] font-bold tracking-wide inline-flex items-center gap-2 transition-colors duration-300" style="font-family: var(--font-jost);">
                       <i class="fa-regular fa-eye text-[#0785DF] text-[13px]"></i>
                       Unlock Floor Plan
                     </span>
                   </div>
                 </a>
                 <div class="p-4 text-center border-t border-gray-100 bg-white">
-                  <h4 class="text-[15.5px] text-[#071B46] font-semibold mb-1" style="font-family: var(--font-jost);" data-config="UNIT_2_TITLE"></h4>
+                  <h4 class="text-[15.5px] text-[#122A48] font-semibold mb-1" style="font-family: var(--font-jost);" data-config="UNIT_2_TITLE"></h4>
                   <p class="text-[12.5px] text-gray-600 font-medium m-0">Size : <span data-config="UNIT_2_SIZE"></span></p>
                 </div>
               </div>
@@ -2834,14 +2832,14 @@ nav.fixed{
                     <span class="w-10 h-10 rounded-full bg-white shadow-md flex items-center justify-center text-[#0785DF]">
                       <i class="fa-solid fa-lock text-[15px]"></i>
                     </span>
-                    <span class="bg-white group-hover:bg-[#EDF5FC] text-[#071B46] shadow-lg px-4 py-2 rounded-full text-[12px] font-bold tracking-wide inline-flex items-center gap-2 transition-colors duration-300" style="font-family: var(--font-jost);">
+                    <span class="bg-white group-hover:bg-[#EDF5FC] text-[#122A48] shadow-lg px-4 py-2 rounded-full text-[12px] font-bold tracking-wide inline-flex items-center gap-2 transition-colors duration-300" style="font-family: var(--font-jost);">
                       <i class="fa-regular fa-eye text-[#0785DF] text-[13px]"></i>
                       Unlock Floor Plan
                     </span>
                   </div>
                 </a>
                 <div class="p-4 text-center border-t border-gray-100 bg-white">
-                  <h4 class="text-[15.5px] text-[#071B46] font-semibold mb-1" style="font-family: var(--font-jost);" data-config="UNIT_3_TITLE"></h4>
+                  <h4 class="text-[15.5px] text-[#122A48] font-semibold mb-1" style="font-family: var(--font-jost);" data-config="UNIT_3_TITLE"></h4>
                   <p class="text-[12.5px] text-gray-600 font-medium m-0">Size : <span data-config="UNIT_3_SIZE"></span></p>
                 </div>
               </div>
@@ -2859,14 +2857,14 @@ nav.fixed{
                     <span class="w-10 h-10 rounded-full bg-white shadow-md flex items-center justify-center text-[#0785DF]">
                       <i class="fa-solid fa-lock text-[15px]"></i>
                     </span>
-                    <span class="bg-white group-hover:bg-[#EDF5FC] text-[#071B46] shadow-lg px-4 py-2 rounded-full text-[12px] font-bold tracking-wide inline-flex items-center gap-2 transition-colors duration-300" style="font-family: var(--font-jost);">
+                    <span class="bg-white group-hover:bg-[#EDF5FC] text-[#122A48] shadow-lg px-4 py-2 rounded-full text-[12px] font-bold tracking-wide inline-flex items-center gap-2 transition-colors duration-300" style="font-family: var(--font-jost);">
                       <i class="fa-regular fa-eye text-[#0785DF] text-[13px]"></i>
                       Unlock Floor Plan
                     </span>
                   </div>
                 </a>
                 <div class="p-4 text-center border-t border-gray-100 bg-white">
-                  <h4 class="text-[15.5px] text-[#071B46] font-semibold mb-1" style="font-family: var(--font-jost);" data-config="UNIT_4_TITLE"></h4>
+                  <h4 class="text-[15.5px] text-[#122A48] font-semibold mb-1" style="font-family: var(--font-jost);" data-config="UNIT_4_TITLE"></h4>
                   <p class="text-[12.5px] text-gray-600 font-medium m-0">Size : <span data-config="UNIT_4_SIZE"></span></p>
                 </div>
               </div>
@@ -2932,7 +2930,7 @@ nav.fixed{
             data-aos-delay="200"
           >
             <!-- Form Header -->
-            <div style="background: linear-gradient(135deg, #071B46 0%, #04112E 100%); padding: 18px 24px; position: relative; overflow: hidden;">
+            <div style="background: linear-gradient(135deg, #122A48 0%, #0A1B30 100%); padding: 18px 24px; position: relative; overflow: hidden;">
               <div style="position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, var(--color-gold), var(--color-gold-light));"></div>
               <h3 class="dev-card-heading" style="font-family: var(--font-jost); font-weight: 800; font-size: 19px; color: #fff; margin: 0 0 4px; letter-spacing: -0.01em;">
                 Book Site Visit Today
@@ -3039,7 +3037,7 @@ nav.fixed{
 
                 <button
                   type="submit"
-                  class="w-full py-4 text-sm font-bold tracking-widest uppercase transition-all duration-300 rounded-none flex items-center justify-center gap-2 bg-[#0785DF] text-white border-2 border-white hover:bg-[#0569B5] hover:border-white cursor-pointer"
+                  class="w-full py-4 text-sm font-bold tracking-widest uppercase transition-all duration-300 rounded-none flex items-center justify-center gap-2 bg-[#122A48] text-white border-2 border-white hover:bg-[#0569B5] hover:border-white cursor-pointer"
                   style="margin-top: 4px;"
                 >
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
@@ -3060,8 +3058,9 @@ nav.fixed{
          ───────────────────────────────────────────────────────────── -->
     <footer 
       class="relative bg-cover bg-center bg-fixed" 
-      style="color: #fff;"
+      style="color: #fff; background-color: #122A48;"
     >
+      <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(18, 42, 72, 0.88) 0%, rgba(10, 27, 48, 0.94) 100%); z-index: 1; pointer-events: none;"></div>
       <div class="relative z-10">
         <div class="max-w-[860px] mx-auto px-2 sm:px-6 pt-14 pb-8 text-center">
           <h2 
@@ -3525,13 +3524,13 @@ nav.fixed{
         const floorContent = document.getElementById("planContentFloor");
 
         if (tab === "master") {
-          masterBtn.className = "px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-l-0 border-[#0785DF] bg-[#0785DF] text-white";
-          floorBtn.className = "px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-[#0785DF] bg-white text-[#0785DF]";
+          masterBtn.className = "px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-l-0 border-[#122A48] bg-[#122A48] text-white";
+          floorBtn.className = "px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-[#122A48] bg-white text-[#122A48]";
           if (masterContent) masterContent.style.display = "block";
           if (floorContent) floorContent.style.display = "none";
         } else {
-          floorBtn.className = "px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-[#0785DF] bg-[#0785DF] text-white";
-          masterBtn.className = "px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-l-0 border-[#0785DF] bg-white text-[#0785DF]";
+          floorBtn.className = "px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-[#122A48] bg-[#122A48] text-white";
+          masterBtn.className = "px-8 py-3 text-[17px] font-medium transition-all cursor-pointer border border-l-0 border-[#122A48] bg-white text-[#122A48]";
           if (masterContent) masterContent.style.display = "none";
           if (floorContent) floorContent.style.display = "block";
         }
