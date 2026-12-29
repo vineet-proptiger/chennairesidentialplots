@@ -1,0 +1,11 @@
+RewriteEngine On
+
+# Rewrite /pattipulam-ecr-plots and /new-launch to index.html (preserves URL & query/UTM params)
+RewriteRule ^pattipulam-ecr-plots/?$ index.html [L]
+RewriteRule ^new-launch/?$ index.html [L]
+
+# Clean URLs for subpages
+RewriteRule ^privacy-policy/?$ privacy-policy.html [L]
+RewriteRule ^terms-and-conditions/?$ terms-and-conditions.html [L]
+RewriteRule ^faqs/?$ faqs.html [L]
+RewriteRule ^sitemap/?$ sitemap.html [L]
