@@ -3,16 +3,13 @@
 // 1. MASTER THEME COLORS 
 // ===============================
 window.THEME_COLORS = {
-  primary: "#0785DF",      // Accent Blue (CTAs, icons, active highlights)
-  hover: "#0569B5",        // Deep Blue (Hover states)
+  primary: "#0785DF",      // Accent Blue
+  hover: "#0569B5",        // Deep Blue
   btnText: "#FFFFFF",      // White
-  mainHeading: "#122A48",  // Mandatory Dark Blue (Main Headings)
-  subHeading: "#0785DF",   // Accent Blue (Subheadings & Location)
-  heading: "#122A48",      // Mandatory Dark Blue (Brand, Navbar, Cards & Labels)
-  text: "#374151",         // Body Content & Paragraph Text Color
-  brandNavy: "#122A48",    // Mandatory Dark Blue
-  accentBlue: "#0785DF",   // Accent Blue
-  deepBlue: "#0569B5",     // Deep Blue
+  mainHeading: "#122A48",  // Dark Blue (Main Headings)
+  subHeading: "#0785DF",   // Accent Blue (Subheadings)
+  heading: "#122A48",      // Dark Blue (Brand, Navbar, Buttons)
+  text: "#374151",         // Body Text
   lightBlue: "#86B9ED",    // Light Blue
   softBg: "#EDF5FC"        // Soft Background
 };
@@ -213,19 +210,6 @@ window.applyThemeColors = function () {
   // 1. Set CSS root variables
   const root = document.documentElement;
   if (root && root.style) {
-    root.style.setProperty("--theme-primary", primary);
-    root.style.setProperty("--theme-hover", hover);
-    root.style.setProperty("--theme-btn-text", btnText);
-    root.style.setProperty("--theme-main-heading", mainHeading);
-    root.style.setProperty("--theme-sub-heading", subHeading);
-    root.style.setProperty("--theme-heading", heading);
-    root.style.setProperty("--theme-text", text);
-
-    root.style.setProperty("--gold", primary);
-    root.style.setProperty("--green", primary);
-    root.style.setProperty("--brand-purple", primary);
-    root.style.setProperty("--birla-blue", primary);
-    root.style.setProperty("--blue", heading);
     root.style.setProperty("--color-gold", primary);
     root.style.setProperty("--color-gold-light", lightBlue);
     root.style.setProperty("--color-gold-dark", hover);
