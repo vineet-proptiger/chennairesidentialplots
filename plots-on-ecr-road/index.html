@@ -1413,8 +1413,8 @@ nav.fixed{
   .hero-bullet-item svg{
     width:18px!important;
     height:18px!important;
-    background-color:var(--color-gold)!important;
-    border:1.5px solid var(--color-gold)!important;
+    background-color:var(--color-brand)!important;
+    border:1.5px solid var(--color-brand)!important;
     border-radius:50%!important;
     padding:2.5px!important;
     flex-shrink:0!important;
@@ -1433,10 +1433,9 @@ nav.fixed{
     width:100%!important;
     box-sizing:border-box!important;
     background:linear-gradient(
-      115deg,
-      var(--color-gold) 0%,
-      var(--color-gold-dark) 48%,
-      var(--color-brand) 100%
+      135deg,
+      var(--color-cream-bg) 0%,
+      color-mix(in srgb,var(--color-gold-light) 35%,#FFFFFF) 100%
     )!important;
     border:1.5px solid var(--color-gold-light)!important;
     border-radius:18px!important;
@@ -1446,8 +1445,8 @@ nav.fixed{
     flex-direction:column!important;
     align-items:center!important;
     gap:8px!important;
-    box-shadow:0 6px 20px color-mix(in srgb,var(--color-brand) 28%,transparent),
-    inset 0 1px 0 color-mix(in srgb,var(--color-bg) 18%,transparent)!important;
+    box-shadow:0 4px 16px color-mix(in srgb,var(--color-brand) 10%,transparent),
+    inset 0 1px 0 color-mix(in srgb,var(--color-bg) 70%,transparent)!important;
     text-shadow:none!important;
     text-align:center!important;
     position:relative!important;
@@ -1457,7 +1456,7 @@ nav.fixed{
   .hero-price-title{
     font-size:16px!important;
     font-weight:700!important;
-    color:#FFFFFF!important;
+    color:var(--color-brand)!important;
     letter-spacing:0.03em!important;
     text-transform:capitalize!important;
     display:block!important;
@@ -1467,27 +1466,28 @@ nav.fixed{
   .hero-price-line br{display:none!important}
 
   .hero-price-badge{
-    background:color-mix(in srgb,var(--color-bg) 14%,transparent)!important;
-    border:1px solid color-mix(in srgb,var(--color-gold-light) 70%,#FFFFFF)!important;
+    background:rgba(255,255,255,0.75)!important;
+    border:1.25px solid color-mix(in srgb,var(--color-brand) 22%,transparent)!important;
     border-radius:9999px!important;
     padding:5px 22px 5px 16px!important;
     gap:8px!important;
     display:inline-flex!important;
     align-items:center!important;
     margin:0!important;
-    box-shadow:inset 0 1px 2px color-mix(in srgb,var(--color-bg) 15%,transparent)!important;
+    box-shadow:0 2px 8px color-mix(in srgb,var(--color-brand) 8%,transparent)!important;
     animation:heroPriceBadgeBlink 1.4s infinite!important
   }
 
   .hero-price-leaf{
     width:20px!important;
-    height:20px!important
+    height:20px!important;
+    mix-blend-mode:normal!important
   }
 
   .hero-price-badge .hero-price-amt{
     font-size:21px!important;
     font-weight:800!important;
-    color:var(--color-bg)!important;
+    color:var(--color-brand)!important;
     letter-spacing:0.02em!important
   }
 
@@ -1766,7 +1766,7 @@ nav.fixed{
             style="font-size: 16px; font-weight: 600; text-transform: none; display: inline-flex; align-items: center; flex-wrap: wrap; gap: 8px;"
           >
             <span class="hero-location-text" style="display: inline-flex; align-items: center; gap: 6px;">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0785DF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--color-brand)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;">
                 <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
                 <circle cx="12" cy="10" r="3" />
               </svg>
@@ -1832,7 +1832,7 @@ nav.fixed{
 
         <!-- CTA Row -->
         <div class="hero-cta-row" style="margin-top: 16px;">
-          <a
+          <!-- <a
             href=""
             class="btn-gold-outline hero-btn-one call-link"
             style="border-radius: 50px !important; font-size: 12px; padding: 11px 22px; font-weight: 700; text-transform: uppercase; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; text-decoration: none;"
@@ -1841,7 +1841,7 @@ nav.fixed{
               <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
             </svg>
             Call Now
-          </a>
+          </a> -->
 
           <button
             type="button"
